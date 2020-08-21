@@ -14,6 +14,6 @@ If everything is setup correctly, you can start CarrionManagerConsole.exe.
 From there you can install your custom maps and launch them.
 
 # Navigation
-[Home](https://github.com/Encreedem/Carrion/wiki)  
-[Download & Install Custom Maps](https://github.com/Encreedem/Carrion/wiki/Download-&-Install-Custom-Maps)  
-[Configuration & Settings](https://github.com/Encreedem/Carrion/wiki/Configuration-&-Settings)
+[[Home]]  
+[[Download and Install Custom Maps]]  
+[[Configuration and Settings]]
