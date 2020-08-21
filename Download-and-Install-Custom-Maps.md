@@ -40,7 +40,7 @@ If the program doesn't launch and instead shows errors, read the error descripti
 Open the Map Installer by navigating with the arrow keys and pressing Enter or open it directly by pressing 2.  
 ![](https://i.imgur.com/XZtwi5N.png)  
 
-The extracted custom maps will show up under "Available Custom Maps". The map name is the name of the folder containing the "Levels" and "Scripts" folder.  
+The extracted custom maps will show up under "Available Custom Maps". The map name is the name of the folder containing the "Levels" and "Scripts" folders.  
 ![](https://i.imgur.com/RsviajK.png)  
 Select the map you want to install and press Space or Enter to bring up the confirmation dialog.  
 ![](https://i.imgur.com/Aruzwtk.png)  
@@ -53,9 +53,10 @@ The fact that files already exist can have two reasons:
 1. The files are part of the original game. Some of cuni's earlier maps were created before the game was released and therefore these levels have the same name as the original game's levels.
 ### Restoring Files
 Currently the Carrion Manager Console doesn't automatically backup and restore overwritten level and script files. This is planned for future releases.  
-If Carrion is installed via Steam, you can restore any overwritten files by [verifying the integrity of game files](https://support.steampowered.com/kb_article.php?ref=2037-QEUH-3335)
+If Carrion is installed via Steam, you can restore any overwritten files (from the original game) by [verifying the integrity of game files](https://support.steampowered.com/kb_article.php?ref=2037-QEUH-3335)
 
 # Navigation
 [[Home]]  
 [[Getting Started]]  
-[[Configuration and Settings]]
+[[Configuration and Settings]]  
+[[Feedback]]  
