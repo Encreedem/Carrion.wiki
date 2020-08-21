@@ -36,7 +36,7 @@ The map can also be within one or more folders:
 
 # Installation
 Open the Carrion Manager Console.  
-If the program doesn't launch and instead shows errors, read the error description carefully and check the [Setup](https://github.com/Encreedem/Carrion/wiki/Setup) page to make sure everything is configured properly.  
+If the program doesn't launch and instead shows errors, read the error description carefully and check the [[Configuration and Settings]] page to make sure everything is configured properly.  
 Open the Map Installer by navigating with the arrow keys and pressing Enter or open it directly by pressing 2.  
 ![](https://i.imgur.com/XZtwi5N.png)  
 
@@ -54,3 +54,8 @@ The fact that files already exist can have two reasons:
 ### Restoring Files
 Currently the Carrion Manager Console doesn't automatically backup and restore overwritten level and script files. This is planned for future releases.  
 If Carrion is installed via Steam, you can restore any overwritten files by [verifying the integrity of game files](https://support.steampowered.com/kb_article.php?ref=2037-QEUH-3335)
+
+# Navigation
+[[Home]]  
+[[Getting Started]]  
+[[Configuration and Settings]]
