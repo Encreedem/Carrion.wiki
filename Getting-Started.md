@@ -11,7 +11,7 @@
 
 ### You're good to go!
 If everything is setup correctly, you can start CarrionManagerConsole.exe.  
-From there you can install your custom maps and launch them.
+From there you can [[Download and Install Custom Maps]].
 
 # Navigation
 [[Home]]  
