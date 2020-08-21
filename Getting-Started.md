@@ -7,7 +7,7 @@
 1. Extract it anywhere on your PC
 1. Open the extracted folder and edit the configuration file "CarrionManagerConsole.cfg".
     * If the file doesn't exist then start CarrionManagerConsole.exe to automatically create it.
-    * View the [Settings page](https://github.com/Encreedem/Carrion/wiki/Settings) for more information.
+    * View [[Configuration and Settings]] for more information.
 
 ### You're good to go!
 If everything is setup correctly, you can start CarrionManagerConsole.exe.  
