@@ -32,3 +32,8 @@ OS: Windows 10 64 bit
 Platform: Steam  
 Version: v0.1 Alpha  
 Additional context/files: [Zipped map folder]
+# Navigation
+[[Home]]  
+[[Getting Started]]  
+[[Download and Install Custom Maps]]  
+[[Configuration and Settings]]  
