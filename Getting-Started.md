@@ -1,4 +1,6 @@
 # Requirements
+* A 64 bit operating system
+    * Making a 32 bit compatible version might be possible. [[Contact me|Feedback]] if you need one.
 * [Carrion](https://store.steampowered.com/app/953490/CARRION/)
 * [.NET Core Runtime](https://dotnet.microsoft.com/download/dotnet-core/current/runtime)
 
