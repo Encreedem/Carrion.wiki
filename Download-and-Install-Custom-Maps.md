@@ -54,9 +54,3 @@ The fact that files already exist can have two reasons:
 ### Restoring Files
 Currently the Carrion Manager Console doesn't automatically backup and restore overwritten level and script files. This is planned for future releases.  
 If Carrion is installed via Steam, you can restore any overwritten files (from the original game) by [verifying the integrity of game files](https://support.steampowered.com/kb_article.php?ref=2037-QEUH-3335)
-
-# Navigation
-[[Home]]  
-[[Getting Started]]  
-[[Configuration and Settings]]  
-[[Feedback]]  
