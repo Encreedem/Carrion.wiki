@@ -1,10 +1,12 @@
 # Summary
-* Create a Custom Maps folder and write its path into CarrionManagerConsole.cfg
+* (optional) Create a Custom Maps folder and write its path into CarrionManagerConsole.cfg
 * Download one or more custom maps
 * Extract the map(s) to the Custom Maps folder
 * Install the map via the CMC Map Installer
 
 # Preparation: Create a Custom Maps folder
+_Note: You can also use the existing Custom Maps folder located in "...\CarrionManagerConsole\Custom Maps\" and skip this step._  
+
 Create a folder where you will place all downloaded custom maps. Copy its path to your clipboard.
 
 ![Click "Copy Path" at the top of Windows Explorer](https://i.imgur.com/8riWSvr.png)
