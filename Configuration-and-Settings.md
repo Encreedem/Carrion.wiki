@@ -10,8 +10,3 @@ All settings are specified and stored in CarrionManagerConsole.cfg which is in t
 * **AppDataPath**: The full path to the folder containing Carrion's saves folder and settings.json
 * **ManageSaves**: Whether saves should automatically be backed up and loaded when you launch a map.
     * "true" or "false"
-
-# Navigation
-[[Home]]  
-[[Getting Started]]  
-[[Download and Install Custom Maps]]  
