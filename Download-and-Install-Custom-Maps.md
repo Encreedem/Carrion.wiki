@@ -40,17 +40,17 @@ If the program doesn't launch and instead shows errors, read the error descripti
 Open the Map Installer by navigating with the arrow keys and pressing Enter or open it directly by pressing 2.  
 ![](https://i.imgur.com/XZtwi5N.png)  
 
-The extracted custom maps will show up under "Available Custom Maps". The map name is the name of the folder containing the "Levels" and "Scripts" folders.  
+The extracted custom maps will show up under "Available Custom Maps". The map name is the name that the map maker specified via MapInfo.txt or otherwise the name of the folder containing the "Levels" and "Scripts" folders.  
 ![](https://i.imgur.com/RsviajK.png)  
 Select the map you want to install and press Space or Enter to bring up the confirmation dialog.  
 ![](https://i.imgur.com/Aruzwtk.png)  
 Select "Install" and confirm to install the map.  
 ![](https://i.imgur.com/cDSkRpt.png)
 ### Overwriting Files
-The program will warn you if installing a map would overwrite files that are already in the game folder. Before overwriting anything, you should go to the game's folder and backup the Levels and Scripts folders, especially if you are unsure whether the potentially overwritten files are from the original game or from a custom level.  
+The program will warn you if installing a map would overwrite files that are already in the game folder. You can choose to either overwrite existing files (these overwritten files will be permanently deleted cannot be restored) or to backup existing files, in which case the files will be copied to the backup folder specified in CarrionManagerConsole.cfg.  
 The fact that files already exist can have two reasons:
-1. The map is already installed (i.e. you have installed it manually) but it's not marked as installed. Usually you can just overwrite these files.
+1. The map is already installed (i.e. you have installed it manually) but it's not marked as installed. If these files are from a custom map you downloaded, then you can usually just overwrite these files.  
 1. The files are part of the original game. Some of cuni's earlier maps were created before the game was released and therefore these levels have the same name as the original game's levels.
 ### Restoring Files
-Currently the Carrion Manager Console doesn't automatically backup and restore overwritten level and script files. This is planned for future releases.  
+After you uninstall a level, any backed up files will be moved from the backup folder to their original location.  
 If Carrion is installed via Steam, you can restore any overwritten files (from the original game) by [verifying the integrity of game files](https://support.steampowered.com/kb_article.php?ref=2037-QEUH-3335)
